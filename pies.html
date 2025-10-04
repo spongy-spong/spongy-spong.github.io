@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="el">
+
+    <head>
+        <meta charset="utf-8">
+        <title>Οι Πίτες του Πίτου - Οι Πίτες</title>
+    </head>
+
+    <body>
+        <header>
+            <h2><a href="index.html">Οι Πίτες του Πίτου</a></h2>
+            <p>Πάρε μου μια... πίτα!</p>
+            <nav>
+                <ul>
+                    <li><a href="store.html">Το Κατάστημα</a></li>
+                    <li><a href="pies.html">Οι Πίτες</a></li>
+                    <li><a href="contact.html">Επικοινωνία</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <h1>Οι Πίτες</h1>
+            <article>
+                <h2>Οι Πίτες μας!</h2>
+                <table>
+                    <tr>
+                        <td><img src="/exercise02_images/spanakopita.jpg" alt="Φωτογραφία σπανακόπιτας"></td>
+                        <td>Σπανακόπιτα</td>
+                        <td>4€</td>
+                    </tr>
+                    <tr>
+                        <td><img src="/exercise02_images/manitaropita.jpg" alt="Φωτογραφία μανιταρόπιτας"></td>
+                        <td>Μανιταρόπιτα</td>
+                        <td>5.5€</td>
+                    </tr>
+                    <tr>
+                        <td><img src="/exercise02_images/prasopita.jpg" alt="Φωτογραφία πρασόπιτας"></td>
+                        <td>Πρασόπιτα</td>
+                        <td>3.5€</td>
+                    </tr>
+                    <tr>
+                        <td><img src="/exercise02_images/boureki.jpg" alt="Φωτογραφία μπουρεκιού"></td>
+                        <td>Μπουρέκι</td>
+                        <td>4.5€</td>
+                    </tr>
+                </table>
+            </article>
+            <article>
+                <h2>Παραγγείλτε τώρα!</h2>
+                <form action="sendData" method="post">
+                    <fieldset>
+                        <legend>
+                            Πληροφορίες Παράδοσης:
+                        </legend>
+                        <label for="name">Ονοματεπώνυμο:</label>
+                        <input type="text" id="name" name="fullname" minlength="3" maxlength="40" required autocomplete="name">
+                        (*)
+                        <br>
+                        <label for="addr">Διεύθυνση (Οδός - Αριθμός):</label>
+                        <input type="text" id="addr" name="address" maxlength="80" required>
+                        (*)
+                        <br>
+                        <label for="locality">Περιοχή:</label>
+                        <select id="locality" name="locality">
+                            <option value="Agia Paraskevi" selected>Αγία Παρασκευή</option>
+                            <option value="Chalandri">Χαλάνδρι</option>
+                            <option value="Cholargos">Χολαργός</option>
+                            <option value="Psychiko">Ψυχικό</option>
+                        </select>
+                        <br>
+                        <label for="email">E-mail:</label>
+                        <input type="email" id="email" name="e-mail" maxlength="100" autocomplete="email">
+                        <br>
+                        <label for="tel">Τηλέφωνο:</label>
+                        <input type="tel" id="tel" name="telephone" maxlength="15" size="15" required autocomplete="tel">
+                        (*)
+                        <br>
+                        <label for="comments">Ειδικές Πληροφορίες για την παράδοση:</label>
+                        <textarea id="comments" name="Delivery_info" cols="40" rows="6"></textarea>
+                        <br>
+                        (*) Τα πεδία είναι υποχρεωτικά
+                        <br>
+                    </fieldset>
+                    <fieldset>
+                        <legend>Παραγγελία:</legend>
+                        <ul>
+                            <li>
+                                <label for="spanaki">Σπανακόπιτες:</label>
+                                <input type="number" id="spanaki" name="spanakopita_quantity" min="0" max="100" step="1" value="0">
+                            </li>
+                            <li>
+                                <label for="manitari">Μανιταρόπιτες:</label>
+                                <input type="number" id="manitari" name="manitaropita_quantity" min="0" max="100" step="1" value="0">
+                            </li>
+                            <li>
+                                <label for="praso">Πρασόπιτες:</label>
+                                <input type="number" id="praso" name="prasopita_quantity" min="0" max="100" step="1" value="0">
+                            </li>
+                            <li>
+                                <label for="mpoureki">Μπουρέκια:</label>
+                                <input type="number" id="mpoureki" name="mpoureki_quantity" min="0" max="100" step="1" value="0">
+                            </li>
+                        </ul>
+                        <input type="checkbox" id="prosfora" name="prosfora_10+1" value="prosfora_on">
+                        <label for="prosfora">Ενσωμάτωση προσφοράς στις 10 η 1 πίτα δώρο</label>
+                    </fieldset>
+                    <fieldset>
+                        <legend>Τρόπος Πληρωμής:</legend>
+                        <input type="radio" id="visa" name="payment_method" required>
+                        <label for="visa">VISA</label>
+                        <input type="radio" id="cash" name="payment_method" checked>
+                        <label for="cash">Μετρητά</label>
+                        <input type="radio" id="eidos" name="payment_method">
+                        <label for="eidos">Είδος</label>
+                    </fieldset>
+                    <input type="submit" value="Αποστολή">
+                    <input type="reset" value="Καθαρισμός">
+                </form>
+            </article>
+        </main>
+
+        <aside>
+            <h2>Προσφορές</h2>
+            <p>Giveaway 1</p>
+            <p>Στις 10 η 1 δώρο</p>
+        </aside>
+
+        <footer>
+            <p>&copy; Οι Πίτες του Πίτου 2025</p>
+        </footer>
+        
+    </body>
+
+</html>
